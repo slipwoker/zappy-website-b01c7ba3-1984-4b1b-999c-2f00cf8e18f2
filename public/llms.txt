@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+ב-Nexos תמצאו מוצרים מעולים לילדים, נוער ומבוגרים במחירים שווים. חנות אונליין לילדים ומשפחות עם אפשרות איסוף עצמי נוחה. הזמינו עכשיו וחסכו זמן!
+
+### חוויית האיסוף
+https://example.com/pickup-experience
+גלו את חוויית האיסוף העצמי של Nexos — מהירה, נוחה ונעימה. הזמינו מוצרים אונליין ואספו אותם בנקודת האיסוף הקרובה אליכם ללא המתנה. חסכו על משלוח!
+
+### אודות
+https://example.com/about
+Nexos נוסדה מתוך אהבה אמיתית למכירת מוצרים איכותיים לכל המשפחה. הכירו את הצוות, הערכים והחזון שהפכו אותנו לחנות המועדפת על ילדים, נוער ומבוגרים בישראל.
+
+### צור קשר
+https://example.com/contact
+יש שאלה על מוצר, הזמנה או איסוף עצמי? צוות Nexos זמין לכם ומחכה לעזור. צרו קשר עכשיו ונחזור אליכם במהירות עם כל התשובות שאתם צריכים.
+
+### Products
+https://example.com/products
+המוצרים שלנו - Nexos
+
+### Cart
+https://example.com/cart
+עגלת הקניות שלך
+
+### Checkout
+https://example.com/checkout
+תשלום
+
+### Login
+https://example.com/login
+התחברות לקוחות
+
+### Account
+https://example.com/account
+החשבון שלי
+
+### Order Success
+https://example.com/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - Nexos
+
+### Category
+https://example.com/category/:slug
+מוצרים - Nexos
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
